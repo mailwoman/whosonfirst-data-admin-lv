@@ -9,6 +9,19 @@
     "geom:bbox":"26.68722,56.29354,26.68722,56.29354",
     "geom:latitude":56.29354,
     "geom:longitude":26.68722,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0760258",
+    "gn:asciiname":"Lielie Leici",
+    "gn:country_code":"LV",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148011,
+    "gn:latitude":56.29354,
+    "gn:longitude":26.68722,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Lielie Lei\u010di",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685929 (Preilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148011: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148011"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040532,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Lielie Lei\u010di",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

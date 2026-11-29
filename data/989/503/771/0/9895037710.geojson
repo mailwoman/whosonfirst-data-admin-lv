@@ -9,6 +9,18 @@
     "geom:bbox":"27.42098,56.53842,27.42098,56.53842",
     "geom:latitude":56.53842,
     "geom:longitude":27.42098,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Skudras",
+    "gn:country_code":"LV",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12009501,
+    "gn:latitude":56.53842,
+    "gn:longitude":27.42098,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Skudras",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12009501: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12009501"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037710,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Skudras",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

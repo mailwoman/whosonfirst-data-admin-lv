@@ -9,6 +9,19 @@
     "geom:bbox":"27.6357,56.9596,27.6357,56.9596",
     "geom:latitude":56.9596,
     "geom:longitude":27.6357,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"0384400",
+    "gn:asciiname":"Putrova",
+    "gn:country_code":"LV",
+    "gn:dem":95,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147630,
+    "gn:latitude":56.9596,
+    "gn:longitude":27.6357,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Putrova",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686235 (Balvu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147630: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147630"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040158,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Putrova",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

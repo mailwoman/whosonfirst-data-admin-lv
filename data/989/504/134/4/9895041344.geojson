@@ -9,6 +9,19 @@
     "geom:bbox":"21.60321,56.7381,21.60321,56.7381",
     "geom:latitude":56.7381,
     "geom:longitude":21.60321,
+    "gn:admin1_code":"DN",
+    "gn:admin2_code":"0640672",
+    "gn:asciiname":"Stakeldanga",
+    "gn:country_code":"LV",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148833,
+    "gn:latitude":56.7381,
+    "gn:longitude":21.60321,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"\u0160takeldanga",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008381 (Dienvidkurzemes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148833"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041344,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"\u0160takeldanga",
     "wof:parent_id":9895008381,
     "wof:placetype":"locality",

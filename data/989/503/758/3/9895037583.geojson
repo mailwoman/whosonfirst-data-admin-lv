@@ -9,6 +9,18 @@
     "geom:bbox":"27.28809,56.66878,27.28809,56.66878",
     "geom:latitude":56.66878,
     "geom:longitude":27.28809,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Lizdiki",
+    "gn:country_code":"LV",
+    "gn:dem":163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006729,
+    "gn:latitude":56.66878,
+    "gn:longitude":27.28809,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Lizdiki",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006729"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037583,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Lizdiki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"27.29383,56.58559,27.29383,56.58559",
     "geom:latitude":56.58559,
     "geom:longitude":27.29383,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Olutniki",
+    "gn:country_code":"LV",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12008772,
+    "gn:latitude":56.58559,
+    "gn:longitude":27.29383,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ol\u016btn\u012bki",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12008772: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12008772"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037622,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Ol\u016btn\u012bki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

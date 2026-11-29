@@ -9,6 +9,19 @@
     "geom:bbox":"24.04877,56.4583,24.04877,56.4583",
     "geom:latitude":56.4583,
     "geom:longitude":24.04877,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0407776",
+    "gn:asciiname":"Punslavas",
+    "gn:country_code":"LV",
+    "gn:dem":25,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146801,
+    "gn:latitude":56.4583,
+    "gn:longitude":24.04877,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Punslavas",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685851 (Bauskas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146801"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039338,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Punslavas",
     "wof:parent_id":85685851,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.26511,57.58049,22.26511,57.58049",
     "geom:latitude":57.58049,
     "geom:longitude":22.26511,
+    "gn:admin1_code":"28",
+    "gn:admin2_code":"0885150",
+    "gn:asciiname":"Mazoste",
+    "gn:country_code":"LV",
+    "gn:dem":75,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146241,
+    "gn:latitude":57.58049,
+    "gn:longitude":22.26511,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Mazoste",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686157 (Talsu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146241: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146241"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038783,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Mazoste",
     "wof:parent_id":85686157,
     "wof:placetype":"locality",

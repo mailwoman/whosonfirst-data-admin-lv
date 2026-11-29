@@ -9,6 +9,19 @@
     "geom:bbox":"27.2105,55.9945,27.2105,55.9945",
     "geom:latitude":55.9945,
     "geom:longitude":27.2105,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0600274",
+    "gn:asciiname":"Bauriskas",
+    "gn:country_code":"LV",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145314,
+    "gn:latitude":55.9945,
+    "gn:longitude":27.2105,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Bauri\u0161kas",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145314: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145314"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037861,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Bauri\u0161kas",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

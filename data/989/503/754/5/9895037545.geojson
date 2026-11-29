@@ -9,6 +9,18 @@
     "geom:bbox":"27.02886,56.58849,27.02886,56.58849",
     "geom:latitude":56.58849,
     "geom:longitude":27.02886,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Babrovka",
+    "gn:country_code":"LV",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005690,
+    "gn:latitude":56.58849,
+    "gn:longitude":27.02886,
+    "gn:modification_date":"2019-04-13",
+    "gn:name":"Babrovka",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005690"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037545,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Babrovka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

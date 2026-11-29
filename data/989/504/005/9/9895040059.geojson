@@ -9,6 +9,19 @@
     "geom:bbox":"27.13746,56.30552,27.13746,56.30552",
     "geom:latitude":56.30552,
     "geom:longitude":27.13746,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"0780270",
+    "gn:asciiname":"Brizgoni",
+    "gn:country_code":"LV",
+    "gn:dem":178,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147530,
+    "gn:latitude":56.30552,
+    "gn:longitude":27.13746,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Br\u012b\u017egoni",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147530: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147530"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040059,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Br\u012b\u017egoni",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.82418,56.04075,26.82418,56.04075",
     "geom:latitude":56.04075,
     "geom:longitude":26.82418,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440242",
+    "gn:asciiname":"Maza Baranovska",
+    "gn:country_code":"LV",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147993,
+    "gn:latitude":56.04075,
+    "gn:longitude":26.82418,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Maz\u0101 Baranovska",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147993"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040515,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Maz\u0101 Baranovska",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

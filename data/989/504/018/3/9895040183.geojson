@@ -9,6 +9,19 @@
     "geom:bbox":"27.24719,56.3825,27.24719,56.3825",
     "geom:latitude":56.3825,
     "geom:longitude":27.24719,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"0780268",
+    "gn:asciiname":"Serpovka",
+    "gn:country_code":"LV",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147655,
+    "gn:latitude":56.3825,
+    "gn:longitude":27.24719,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Serpovka",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147655"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040183,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Serpovka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

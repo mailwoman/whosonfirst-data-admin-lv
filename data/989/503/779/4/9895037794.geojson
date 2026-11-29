@@ -9,6 +9,19 @@
     "geom:bbox":"24.38054,56.95791,24.38054,56.95791",
     "geom:latitude":56.95791,
     "geom:longitude":24.38054,
+    "gn:admin1_code":"B5",
+    "gn:admin2_code":"0808400",
+    "gn:asciiname":"Mucenieki",
+    "gn:country_code":"LV",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547471,
+    "gn:latitude":56.95791,
+    "gn:longitude":24.38054,
+    "gn:modification_date":"2023-08-02",
+    "gn:name":"Mucenieki",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686069 (Ropa\u017eu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547471: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547471"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037794,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Mucenieki",
     "wof:parent_id":85686069,
     "wof:placetype":"locality",

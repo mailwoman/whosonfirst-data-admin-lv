@@ -9,6 +9,19 @@
     "geom:bbox":"27.8673,56.1075,27.8673,56.1075",
     "geom:latitude":56.1075,
     "geom:longitude":27.8673,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0601050",
+    "gn:asciiname":"Nazari",
+    "gn:country_code":"LV",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147066,
+    "gn:latitude":56.1075,
+    "gn:longitude":27.8673,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Nazari",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147066"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039600,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Nazari",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

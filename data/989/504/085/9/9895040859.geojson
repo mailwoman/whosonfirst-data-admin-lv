@@ -9,6 +9,19 @@
     "geom:bbox":"26.94923,56.48552,26.94923,56.48552",
     "geom:latitude":56.48552,
     "geom:longitude":26.94923,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"0781898",
+    "gn:asciiname":"Beci",
+    "gn:country_code":"LV",
+    "gn:dem":125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148342,
+    "gn:latitude":56.48552,
+    "gn:longitude":26.94923,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Be\u010di",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148342: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148342"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040859,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Be\u010di",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

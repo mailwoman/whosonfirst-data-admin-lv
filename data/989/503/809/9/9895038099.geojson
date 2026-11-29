@@ -9,6 +9,19 @@
     "geom:bbox":"24.1376,56.89109,24.1376,56.89109",
     "geom:latitude":56.89109,
     "geom:longitude":24.1376,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"0800870",
+    "gn:asciiname":"Krustkalni",
+    "gn:country_code":"LV",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145554,
+    "gn:latitude":56.89109,
+    "gn:longitude":24.1376,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Krustkalni",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685999 (Kekavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145554: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145554"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038099,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Krustkalni",
     "wof:parent_id":85685999,
     "wof:placetype":"locality",

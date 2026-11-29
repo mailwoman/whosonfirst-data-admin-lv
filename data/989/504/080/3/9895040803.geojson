@@ -9,6 +9,19 @@
     "geom:bbox":"26.77118,56.45195,26.77118,56.45195",
     "geom:latitude":56.45195,
     "geom:longitude":26.77118,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0766380",
+    "gn:asciiname":"Kristobi",
+    "gn:country_code":"LV",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148285,
+    "gn:latitude":56.45195,
+    "gn:longitude":26.77118,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Kri\u0161tobi",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685929 (Preilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148285: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148285"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040803,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Kri\u0161tobi",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

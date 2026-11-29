@@ -9,6 +9,19 @@
     "geom:bbox":"24.37431,57.65836,24.37431,57.65836",
     "geom:latitude":57.65836,
     "geom:longitude":24.37431,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"0661435",
+    "gn:asciiname":"Ungeni",
+    "gn:country_code":"LV",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":454704,
+    "gn:latitude":57.65836,
+    "gn:longitude":24.37431,
+    "gn:modification_date":"2021-08-04",
+    "gn:name":"U\u0146\u0123eni",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686265 (Limba\u017eu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 454704: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/454704"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037436,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"U\u0146\u0123eni",
     "wof:parent_id":85686265,
     "wof:placetype":"locality",

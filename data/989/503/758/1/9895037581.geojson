@@ -9,6 +9,18 @@
     "geom:bbox":"27.25824,56.66087,27.25824,56.66087",
     "geom:latitude":56.66087,
     "geom:longitude":27.25824,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Sarkankolns",
+    "gn:country_code":"LV",
+    "gn:dem":170,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12006727,
+    "gn:latitude":56.66087,
+    "gn:longitude":27.25824,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Sarka\u0146kolns",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12006727: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12006727"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037581,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Sarka\u0146kolns",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

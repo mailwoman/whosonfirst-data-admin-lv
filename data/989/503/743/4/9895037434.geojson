@@ -9,6 +9,19 @@
     "geom:bbox":"24.67871,56.48949,24.67871,56.48949",
     "geom:latitude":56.48949,
     "geom:longitude":24.67871,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"0409590",
+    "gn:asciiname":"Krici",
+    "gn:country_code":"LV",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":454438,
+    "gn:latitude":56.48949,
+    "gn:longitude":24.67871,
+    "gn:modification_date":"2021-08-04",
+    "gn:name":"Kr\u012b\u010di",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685851 (Bauskas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 454438: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/454438"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037434,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Kr\u012b\u010di",
     "wof:parent_id":85685851,
     "wof:placetype":"locality",

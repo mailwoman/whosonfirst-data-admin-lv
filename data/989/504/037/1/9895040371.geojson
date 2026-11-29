@@ -9,6 +9,19 @@
     "geom:bbox":"21.93614,57.00551,21.93614,57.00551",
     "geom:latitude":57.00551,
     "geom:longitude":21.93614,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"0620272",
+    "gn:asciiname":"Keramika",
+    "gn:country_code":"LV",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147846,
+    "gn:latitude":57.00551,
+    "gn:longitude":21.93614,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Keramika",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686043 (Kuldigas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147846"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040371,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Keramika",
     "wof:parent_id":85686043,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.94056,56.77745,23.94056,56.77745",
     "geom:latitude":56.77745,
     "geom:longitude":23.94056,
+    "gn:admin1_code":"A2",
+    "gn:admin2_code":"0801080",
+    "gn:asciiname":"Parolaine",
+    "gn:country_code":"LV",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146694,
+    "gn:latitude":56.77745,
+    "gn:longitude":23.94056,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"P\u0101rolaine",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685981 (Olaines), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146694"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039233,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"P\u0101rolaine",
     "wof:parent_id":85685981,
     "wof:placetype":"locality",

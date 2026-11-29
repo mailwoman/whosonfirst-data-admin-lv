@@ -9,6 +9,19 @@
     "geom:bbox":"24.63906,57.10847,24.63906,57.10847",
     "geom:latitude":57.10847,
     "geom:longitude":24.63906,
+    "gn:admin1_code":"C7",
+    "gn:admin2_code":"0801864",
+    "gn:asciiname":"Klavas",
+    "gn:country_code":"LV",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145606,
+    "gn:latitude":57.10847,
+    "gn:longitude":24.63906,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"K\u013cavas",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686135 (Siguldas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145606: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145606"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038150,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"K\u013cavas",
     "wof:parent_id":85686135,
     "wof:placetype":"locality",

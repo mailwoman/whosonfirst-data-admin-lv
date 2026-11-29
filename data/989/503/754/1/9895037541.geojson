@@ -9,6 +9,18 @@
     "geom:bbox":"27.15694,56.55753,27.15694,56.55753",
     "geom:latitude":56.55753,
     "geom:longitude":27.15694,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Kondroti",
+    "gn:country_code":"LV",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12005682,
+    "gn:latitude":56.55753,
+    "gn:longitude":27.15694,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Kondroti",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12005682: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12005682"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037541,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Kondroti",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

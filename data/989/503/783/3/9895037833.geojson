@@ -9,6 +9,19 @@
     "geom:bbox":"26.88072,56.05356,26.88072,56.05356",
     "geom:latitude":56.05356,
     "geom:longitude":26.88072,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440242",
+    "gn:asciiname":"Ivanovka",
+    "gn:country_code":"LV",
+    "gn:dem":133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145286,
+    "gn:latitude":56.05356,
+    "gn:longitude":26.88072,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Ivanovka",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145286"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037833,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Ivanovka",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

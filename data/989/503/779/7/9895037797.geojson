@@ -9,6 +9,19 @@
     "geom:bbox":"26.65697,55.72182,26.65697,55.72182",
     "geom:latitude":55.72182,
     "geom:longitude":26.65697,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440250",
+    "gn:asciiname":"Belmontu muiza",
+    "gn:country_code":"LV",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118261,
+    "gn:latitude":55.72182,
+    "gn:longitude":26.65697,
+    "gn:modification_date":"2024-10-25",
+    "gn:name":"Belmontu mui\u017ea",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118261"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037797,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Belmontu mui\u017ea",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

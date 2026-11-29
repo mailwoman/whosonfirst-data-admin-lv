@@ -9,6 +9,19 @@
     "geom:bbox":"26.9177,56.14969,26.9177,56.14969",
     "geom:latitude":56.14969,
     "geom:longitude":26.9177,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0766370",
+    "gn:asciiname":"Rutuli",
+    "gn:country_code":"LV",
+    "gn:dem":144,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147870,
+    "gn:latitude":56.14969,
+    "gn:longitude":26.9177,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Rutu\u013ci",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685929 (Preilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147870: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147870"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040394,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Rutu\u013ci",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

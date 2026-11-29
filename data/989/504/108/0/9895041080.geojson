@@ -9,6 +9,19 @@
     "geom:bbox":"26.4212,55.8871,26.4212,55.8871",
     "geom:latitude":55.8871,
     "geom:longitude":26.4212,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440260",
+    "gn:asciiname":"Samsonovka",
+    "gn:country_code":"LV",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148565,
+    "gn:latitude":55.8871,
+    "gn:longitude":26.4212,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Samsonovka",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148565: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148565"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041080,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Samsonovka",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

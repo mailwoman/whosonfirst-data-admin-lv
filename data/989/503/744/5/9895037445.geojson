@@ -9,6 +9,19 @@
     "geom:bbox":"27.58115,55.98282,27.58115,55.98282",
     "geom:latitude":55.98282,
     "geom:longitude":27.58115,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0901288",
+    "gn:asciiname":"Pupiki",
+    "gn:country_code":"LV",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":456425,
+    "gn:latitude":55.98282,
+    "gn:longitude":27.58115,
+    "gn:modification_date":"2019-02-20",
+    "gn:name":"Pupiki",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 456425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/456425"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037445,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Pupiki",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"27.78706,56.76637,27.78706,56.76637",
     "geom:latitude":56.76637,
     "geom:longitude":27.78706,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"0681068",
+    "gn:asciiname":"Maza Bandarova",
+    "gn:country_code":"LV",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147236,
+    "gn:latitude":56.76637,
+    "gn:longitude":27.78706,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Maz\u0101 Bandarova",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686037 (Ludzas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147236: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147236"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039769,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Maz\u0101 Bandarova",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

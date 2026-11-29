@@ -9,6 +9,19 @@
     "geom:bbox":"26.94601,56.45406,26.94601,56.45406",
     "geom:latitude":56.45406,
     "geom:longitude":26.94601,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"0780288",
+    "gn:asciiname":"Burlakovka",
+    "gn:country_code":"LV",
+    "gn:dem":133,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147851,
+    "gn:latitude":56.45406,
+    "gn:longitude":26.94601,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Burlakovka",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147851: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147851"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040376,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Burlakovka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

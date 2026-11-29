@@ -9,6 +9,19 @@
     "geom:bbox":"26.40803,56.10389,26.40803,56.10389",
     "geom:latitude":56.10389,
     "geom:longitude":26.40803,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440262",
+    "gn:asciiname":"Mazsloboda",
+    "gn:country_code":"LV",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148752,
+    "gn:latitude":56.10389,
+    "gn:longitude":26.40803,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Mazsloboda",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148752: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148752"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041264,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Mazsloboda",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",
