@@ -9,6 +9,19 @@
     "geom:bbox":"25.78992,57.11093,25.78992,57.11093",
     "geom:latitude":57.11093,
     "geom:longitude":25.78992,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"0429392",
+    "gn:asciiname":"Ragazas",
+    "gn:country_code":"LV",
+    "gn:dem":209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":456340,
+    "gn:latitude":57.11093,
+    "gn:longitude":25.78992,
+    "gn:modification_date":"2021-08-04",
+    "gn:name":"R\u0101ga\u017eas",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686193 (Cesu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 456340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/456340"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037444,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"R\u0101ga\u017eas",
     "wof:parent_id":85686193,
     "wof:placetype":"locality",

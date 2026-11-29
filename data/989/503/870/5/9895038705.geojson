@@ -9,6 +9,19 @@
     "geom:bbox":"24.46073,57.2941,24.46073,57.2941",
     "geom:latitude":57.2941,
     "geom:longitude":24.46073,
+    "gn:admin1_code":"C5",
+    "gn:admin2_code":"0809200",
+    "gn:asciiname":"Vaivarini",
+    "gn:country_code":"LV",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146163,
+    "gn:latitude":57.2941,
+    "gn:longitude":24.46073,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Vaivari\u0146i",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686169 (Saulkrastu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146163"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038705,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Vaivari\u0146i",
     "wof:parent_id":85686169,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.38204,56.27978,26.38204,56.27978",
     "geom:latitude":56.27978,
     "geom:longitude":26.38204,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0769190",
+    "gn:asciiname":"Pugaini",
+    "gn:country_code":"LV",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148810,
+    "gn:latitude":56.27978,
+    "gn:longitude":26.38204,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"P\u016bgai\u0146i",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685929 (Preilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148810: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148810"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041321,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"P\u016bgai\u0146i",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"27.97609,56.35547,27.97609,56.35547",
     "geom:latitude":56.35547,
     "geom:longitude":27.97609,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"0681864",
+    "gn:asciiname":"Blonti",
+    "gn:country_code":"LV",
+    "gn:dem":141,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146300,
+    "gn:latitude":56.35547,
+    "gn:longitude":27.97609,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Blonti",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686037 (Ludzas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146300: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146300"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038842,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Blonti",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

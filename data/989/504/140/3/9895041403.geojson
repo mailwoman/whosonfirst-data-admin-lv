@@ -9,6 +9,19 @@
     "geom:bbox":"26.47775,55.98468,26.47775,55.98468",
     "geom:latitude":55.98468,
     "geom:longitude":26.47775,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440294",
+    "gn:asciiname":"Svetini",
+    "gn:country_code":"LV",
+    "gn:dem":93,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456893,
+    "gn:latitude":55.98468,
+    "gn:longitude":26.47775,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sv\u0113ti\u0146i",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456893"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041403,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Sv\u0113ti\u0146i",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

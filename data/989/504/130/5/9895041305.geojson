@@ -9,6 +9,19 @@
     "geom:bbox":"27.6353,55.9335,27.6353,55.9335",
     "geom:latitude":55.9335,
     "geom:longitude":27.6353,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0600286",
+    "gn:asciiname":"Zurilova",
+    "gn:country_code":"LV",
+    "gn:dem":158,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148794,
+    "gn:latitude":55.9335,
+    "gn:longitude":27.6353,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"\u017durilova",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148794"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041305,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"\u017durilova",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

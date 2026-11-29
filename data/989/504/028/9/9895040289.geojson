@@ -9,6 +9,19 @@
     "geom:bbox":"27.39511,55.8355,27.39511,55.8355",
     "geom:latitude":55.8355,
     "geom:longitude":27.39511,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0600284",
+    "gn:asciiname":"Tolojevci",
+    "gn:country_code":"LV",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147764,
+    "gn:latitude":55.8355,
+    "gn:longitude":27.39511,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Tolojevci",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147764"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040289,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Tolojevci",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

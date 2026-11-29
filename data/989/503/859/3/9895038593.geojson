@@ -9,6 +9,19 @@
     "geom:bbox":"26.4187,56.41723,26.4187,56.41723",
     "geom:latitude":56.41723,
     "geom:longitude":26.4187,
+    "gn:admin1_code":"90",
+    "gn:admin2_code":"0761268",
+    "gn:asciiname":"Nicgali",
+    "gn:country_code":"LV",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146050,
+    "gn:latitude":56.41723,
+    "gn:longitude":26.4187,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"N\u012bcga\u013ci",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685943 (Livanu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146050: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146050"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038593,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"N\u012bcga\u013ci",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

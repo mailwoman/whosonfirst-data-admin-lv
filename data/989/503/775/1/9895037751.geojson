@@ -9,6 +9,18 @@
     "geom:bbox":"27.42333,56.62335,27.42333,56.62335",
     "geom:latitude":56.62335,
     "geom:longitude":27.42333,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Telakalni",
+    "gn:country_code":"LV",
+    "gn:dem":165,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12014667,
+    "gn:latitude":56.62335,
+    "gn:longitude":27.42333,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Te\u013cakalni",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12014667: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12014667"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037751,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Te\u013cakalni",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

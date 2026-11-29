@@ -9,6 +9,19 @@
     "geom:bbox":"27.62426,56.51891,27.62426,56.51891",
     "geom:latitude":56.51891,
     "geom:longitude":27.62426,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"0680250",
+    "gn:asciiname":"Mulci",
+    "gn:country_code":"LV",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145694,
+    "gn:latitude":56.51891,
+    "gn:longitude":27.62426,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Mu\u013c\u010di",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686037 (Ludzas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145694"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038238,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Mu\u013c\u010di",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

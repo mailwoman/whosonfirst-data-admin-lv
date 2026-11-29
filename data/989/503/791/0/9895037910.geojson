@@ -9,6 +9,19 @@
     "geom:bbox":"27.07246,56.82941,27.07246,56.82941",
     "geom:latitude":56.82941,
     "geom:longitude":27.07246,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"0380250",
+    "gn:asciiname":"Muramuiza",
+    "gn:country_code":"LV",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145364,
+    "gn:latitude":56.82941,
+    "gn:longitude":27.07246,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"M\u016bramui\u017ea",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686235 (Balvu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145364: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145364"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037910,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"M\u016bramui\u017ea",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

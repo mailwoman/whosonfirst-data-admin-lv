@@ -9,6 +9,19 @@
     "geom:bbox":"27.30814,56.68487,27.30814,56.68487",
     "geom:latitude":56.68487,
     "geom:longitude":27.30814,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"0780250",
+    "gn:asciiname":"Strelci",
+    "gn:country_code":"LV",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148539,
+    "gn:latitude":56.68487,
+    "gn:longitude":27.30814,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Stre\u013c\u010di",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148539: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148539"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041054,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Stre\u013c\u010di",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

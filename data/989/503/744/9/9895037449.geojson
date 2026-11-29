@@ -9,6 +9,19 @@
     "geom:bbox":"26.38038,57.24218,26.38038,57.24218",
     "geom:latitude":57.24218,
     "geom:longitude":26.38038,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"0980284",
+    "gn:asciiname":"Grimnauzi",
+    "gn:country_code":"LV",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":457156,
+    "gn:latitude":57.24218,
+    "gn:longitude":26.38038,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Grimnau\u017ei",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686241 (Gulbenes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 457156: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/457156"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037449,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Grimnau\u017ei",
     "wof:parent_id":85686241,
     "wof:placetype":"locality",

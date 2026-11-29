@@ -9,6 +9,19 @@
     "geom:bbox":"26.70597,56.40715,26.70597,56.40715",
     "geom:latitude":56.40715,
     "geom:longitude":26.70597,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0760274",
+    "gn:asciiname":"Bindari",
+    "gn:country_code":"LV",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145747,
+    "gn:latitude":56.40715,
+    "gn:longitude":26.70597,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Bindari",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685929 (Preilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145747"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038291,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Bindari",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

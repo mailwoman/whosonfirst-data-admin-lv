@@ -9,6 +9,19 @@
     "geom:bbox":"24.47803,56.74308,24.47803,56.74308",
     "geom:latitude":56.74308,
     "geom:longitude":24.47803,
+    "gn:admin1_code":"80",
+    "gn:admin2_code":"0800625",
+    "gn:asciiname":"Skurbeniesi",
+    "gn:country_code":"LV",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":455493,
+    "gn:latitude":56.74308,
+    "gn:longitude":24.47803,
+    "gn:modification_date":"2021-08-04",
+    "gn:name":"Skurbenie\u0161i",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685999 (Kekavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 455493: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/455493"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037442,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Skurbenie\u0161i",
     "wof:parent_id":85685999,
     "wof:placetype":"locality",

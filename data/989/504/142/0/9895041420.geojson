@@ -9,6 +9,19 @@
     "geom:bbox":"23.15296,57.29654,23.15296,57.29654",
     "geom:latitude":57.29654,
     "geom:longitude":23.15296,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"0905150",
+    "gn:asciiname":"Berzciems",
+    "gn:country_code":"LV",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456918,
+    "gn:latitude":57.29654,
+    "gn:longitude":23.15296,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"B\u0113rzciems",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686083 (Tukuma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456918: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456918"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895041420,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"B\u0113rzciems",
     "wof:parent_id":85686083,
     "wof:placetype":"locality",

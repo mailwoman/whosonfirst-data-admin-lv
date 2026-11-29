@@ -9,6 +9,18 @@
     "geom:bbox":"27.47079,56.52062,27.47079,56.52062",
     "geom:latitude":56.52062,
     "geom:longitude":27.47079,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Koselova",
+    "gn:country_code":"LV",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12009518,
+    "gn:latitude":56.52062,
+    "gn:longitude":27.47079,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ko\u0161e\u013cova",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12009518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12009518"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037716,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Ko\u0161e\u013cova",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.73349,55.99083,26.73349,55.99083",
     "geom:latitude":55.99083,
     "geom:longitude":26.73349,
+    "gn:admin1_code":"AN",
+    "gn:admin2_code":"0440270",
+    "gn:asciiname":"Jauna Porecje",
+    "gn:country_code":"LV",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148307,
+    "gn:latitude":55.99083,
+    "gn:longitude":26.73349,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Jaun\u0101 Pore\u010dje",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 9895008382 (Aug\u0161daugavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148307"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040825,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Jaun\u0101 Pore\u010dje",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

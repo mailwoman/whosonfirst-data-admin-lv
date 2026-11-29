@@ -9,6 +9,19 @@
     "geom:bbox":"27.1747,55.993,27.1747,55.993",
     "geom:latitude":55.993,
     "geom:longitude":27.1747,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0600274",
+    "gn:asciiname":"Banceniskas",
+    "gn:country_code":"LV",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145730,
+    "gn:latitude":55.993,
+    "gn:longitude":27.1747,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Banceni\u0161kas",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145730"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038274,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Banceni\u0161kas",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.81485,56.68733,23.81485,56.68733",
     "geom:latitude":56.68733,
     "geom:longitude":23.81485,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"0546744",
+    "gn:asciiname":"Ieceni",
+    "gn:country_code":"LV",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13145601,
+    "gn:latitude":56.68733,
+    "gn:longitude":23.81485,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Iec\u0113ni",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685971 (Jelgavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13145601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13145601"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038145,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Iec\u0113ni",
     "wof:parent_id":85685971,
     "wof:placetype":"locality",

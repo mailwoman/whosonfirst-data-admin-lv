@@ -9,6 +9,18 @@
     "geom:bbox":"28.22342,56.26419,28.22342,56.26419",
     "geom:latitude":56.26419,
     "geom:longitude":28.22342,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Konovalova",
+    "gn:country_code":"LV",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12036592,
+    "gn:latitude":56.26419,
+    "gn:longitude":28.22342,
+    "gn:modification_date":"2021-08-11",
+    "gn:name":"Konovalova",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686037 (Ludzas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12036592: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12036592"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037762,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Konovalova",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

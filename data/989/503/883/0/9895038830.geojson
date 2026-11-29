@@ -9,6 +9,19 @@
     "geom:bbox":"27.0315,56.1148,27.0315,56.1148",
     "geom:latitude":56.1148,
     "geom:longitude":27.0315,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"0604342",
+    "gn:asciiname":"Zaikovscina",
+    "gn:country_code":"LV",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146288,
+    "gn:latitude":56.1148,
+    "gn:longitude":27.0315,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Zaikov\u0161\u010dina",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146288"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895038830,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Zaikov\u0161\u010dina",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

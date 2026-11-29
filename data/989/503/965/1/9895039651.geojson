@@ -9,6 +9,19 @@
     "geom:bbox":"27.20686,56.30678,27.20686,56.30678",
     "geom:latitude":56.30678,
     "geom:longitude":27.20686,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"0780270",
+    "gn:asciiname":"Griscati",
+    "gn:country_code":"LV",
+    "gn:dem":179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147117,
+    "gn:latitude":56.30678,
+    "gn:longitude":27.20686,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Gri\u0161\u010dati",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147117: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147117"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039651,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Gri\u0161\u010dati",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"27.27644,56.5473,27.27644,56.5473",
     "geom:latitude":56.5473,
     "geom:longitude":27.27644,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Kalvi",
+    "gn:country_code":"LV",
+    "gn:dem":163,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12007400,
+    "gn:latitude":56.5473,
+    "gn:longitude":27.27644,
+    "gn:modification_date":"2019-01-12",
+    "gn:name":"Ka\u013cvi",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686095 (Rezeknes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12007400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12007400"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895037606,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Ka\u013cvi",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

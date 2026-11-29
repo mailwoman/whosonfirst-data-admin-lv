@@ -9,6 +9,19 @@
     "geom:bbox":"27.32464,55.83616,27.32464,55.83616",
     "geom:latitude":55.83616,
     "geom:longitude":27.32464,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0600270",
+    "gn:asciiname":"Novoselci",
+    "gn:country_code":"LV",
+    "gn:dem":130,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":457094,
+    "gn:latitude":55.83616,
+    "gn:longitude":27.32464,
+    "gn:modification_date":"2019-02-20",
+    "gn:name":"Novose\u013cci",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685833 (Kraslavas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 457094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/457094"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895037448,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Novose\u013cci",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

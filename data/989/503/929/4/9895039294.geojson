@@ -9,6 +9,19 @@
     "geom:bbox":"24.56055,56.95409,24.56055,56.95409",
     "geom:latitude":56.95409,
     "geom:longitude":24.56055,
+    "gn:admin1_code":"B5",
+    "gn:admin2_code":"0808400",
+    "gn:asciiname":"Bajarkrogs",
+    "gn:country_code":"LV",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13146757,
+    "gn:latitude":56.95409,
+    "gn:longitude":24.56055,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Baj\u0101rkrogs",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686069 (Ropa\u017eu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13146757: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13146757"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039294,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Baj\u0101rkrogs",
     "wof:parent_id":85686069,
     "wof:placetype":"locality",

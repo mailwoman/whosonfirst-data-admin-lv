@@ -9,6 +9,19 @@
     "geom:bbox":"27.56964,56.59676,27.56964,56.59676",
     "geom:latitude":56.59676,
     "geom:longitude":27.56964,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"0684998",
+    "gn:asciiname":"Jaunzelci",
+    "gn:country_code":"LV",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148366,
+    "gn:latitude":56.59676,
+    "gn:longitude":27.56964,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Jaunze\u013c\u010di",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686037 (Ludzas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148366"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040883,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Jaunze\u013c\u010di",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

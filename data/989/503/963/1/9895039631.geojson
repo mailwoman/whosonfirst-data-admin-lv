@@ -9,6 +9,19 @@
     "geom:bbox":"22.32538,57.54426,22.32538,57.54426",
     "geom:latitude":57.54426,
     "geom:longitude":22.32538,
+    "gn:admin1_code":"28",
+    "gn:admin2_code":"0885150",
+    "gn:asciiname":"Ildzere",
+    "gn:country_code":"LV",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13147097,
+    "gn:latitude":57.54426,
+    "gn:longitude":22.32538,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Ildzere",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85686157 (Talsu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13147097: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13147097"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895039631,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Ildzere",
     "wof:parent_id":85686157,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"26.43125,56.43973,26.43125,56.43973",
     "geom:latitude":56.43973,
     "geom:longitude":26.43125,
+    "gn:admin1_code":"90",
+    "gn:admin2_code":"0761268",
+    "gn:asciiname":"Rudzetinas",
+    "gn:country_code":"LV",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13148440,
+    "gn:latitude":56.43973,
+    "gn:longitude":26.43125,
+    "gn:modification_date":"2024-12-13",
+    "gn:name":"Rudz\u0113ti\u0146as",
+    "gn:timezone":"Europe/Riga",
     "iso:country":"LV",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85685943 (Livanu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13148440: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13148440"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895040956,
-    "wof:lastmodified":1795734962,
+    "wof:lastmodified":1795932861,
     "wof:name":"Rudz\u0113ti\u0146as",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",
