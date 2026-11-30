@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146424"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8211461336531: \"70092871-dbf7-4fb9-aaf4-66904ef69c68\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146424
+        "gn:id":13146424,
+        "ovtr:id":"70092871-dbf7-4fb9-aaf4-66904ef69c68"
     },
     "wof:country":"LV",
     "wof:geomhash":"9cb2f1854d51ce6885f5438f70476a78",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038965,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"L\u012btaunieki",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

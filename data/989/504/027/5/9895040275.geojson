@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147749"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8213169722018: \"d4ed6f25-ede8-4cd8-b236-b2558256b2d3\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147749
+        "gn:id":13147749,
+        "ovtr:id":"d4ed6f25-ede8-4cd8-b236-b2558256b2d3"
     },
     "wof:country":"LV",
     "wof:geomhash":"e2b4c1738aa0cc72e0e13301482dc6b5",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040275,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalnacki",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148867"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8117876860768: \"eeb4dba5-029f-432e-8f8d-a617aa7af93d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148867
+        "gn:id":13148867,
+        "ovtr:id":"eeb4dba5-029f-432e-8f8d-a617aa7af93d"
     },
     "wof:country":"LV",
     "wof:geomhash":"f0460b2a17ca552fce7ca30dfefdf713",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041377,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lauskinieki",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

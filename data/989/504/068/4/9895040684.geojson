@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148165"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8793332365919: \"134a4bf8-fe68-48c0-aee2-5880789d8749\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148165
+        "gn:id":13148165,
+        "ovtr:id":"134a4bf8-fe68-48c0-aee2-5880789d8749"
     },
     "wof:country":"LV",
     "wof:geomhash":"81a3b16c5e8d855960f2f94ca5689fa3",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040684,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maz\u0101 Lukn\u012bca",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

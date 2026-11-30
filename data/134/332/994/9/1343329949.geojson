@@ -27,6 +27,12 @@
     "lbl:bbox":"27.6468,56.24895,27.6868,56.28895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042954146038: \"085d61a6-a52f-4931-8f96-a37eb095c556\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460119
+        "gn:id":460119,
+        "ovtr:id":"085d61a6-a52f-4931-8f96-a37eb095c556"
     },
     "wof:country":"LV",
     "wof:geomhash":"06afd18ef5c8cc73ae33b2f6cb24d03a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343329949,
-    "wof:lastmodified":1566598777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dzerkali",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

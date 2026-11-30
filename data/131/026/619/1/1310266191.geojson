@@ -26,6 +26,12 @@
     "lbl:bbox":"22.61366,57.56335,22.65366,57.60335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187424747934: \"394fe863-e945-4085-b99b-4c818f6faec6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":456393
+        "gn:id":456393,
+        "ovtr:id":"394fe863-e945-4085-b99b-4c818f6faec6"
     },
     "wof:country":"LV",
     "wof:geomhash":"d4d1b998b9b87b637e8635a5a8baf4c0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310266191,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purvciems",
     "wof:parent_id":85686157,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"26.47525,56.38987,26.51525,56.42987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147509995745: \"cd59444c-a4b6-4901-ae02-df26dd41d49f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460872
+        "gn:id":460872,
+        "ovtr:id":"cd59444c-a4b6-4901-ae02-df26dd41d49f"
     },
     "wof:country":"LV",
     "wof:geomhash":"ff33dafd757be9ba0ace248416acfcde",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292957247,
-    "wof:lastmodified":1566598840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barauka",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

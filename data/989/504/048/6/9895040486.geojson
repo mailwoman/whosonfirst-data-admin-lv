@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147964: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147964"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8550858066697: \"e5964ca3-5647-4182-8ba5-9a231ee7d9f2\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147964
+        "gn:id":13147964,
+        "ovtr:id":"e5964ca3-5647-4182-8ba5-9a231ee7d9f2"
     },
     "wof:country":"LV",
     "wof:geomhash":"d7db55b08f62edd48e2564f4619eb392",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040486,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"L\u016bzenieki",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

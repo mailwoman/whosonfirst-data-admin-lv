@@ -27,6 +27,12 @@
     "lbl:bbox":"27.3901,56.84634,27.4301,56.88634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8950508818667: \"dcd08265-b20f-4ea9-bb24-53736566147c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":459010
+        "gn:id":459010,
+        "ovtr:id":"dcd08265-b20f-4ea9-bb24-53736566147c"
     },
     "wof:country":"LV",
     "wof:geomhash":"8b55d18e0f283e10cec9f626b314cc84",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293304279,
-    "wof:lastmodified":1566598834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapessils",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

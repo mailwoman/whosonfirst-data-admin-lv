@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148533"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8223371651415: \"4b379bbb-52b8-463a-96a9-5eb9b9f3882c\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148533
+        "gn:id":13148533,
+        "ovtr:id":"4b379bbb-52b8-463a-96a9-5eb9b9f3882c"
     },
     "wof:country":"LV",
     "wof:geomhash":"905b2203bc1f71a4daffd8129e626f01",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041048,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horo\u0161eva",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

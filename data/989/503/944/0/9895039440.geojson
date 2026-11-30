@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146904: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146904"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8329129749742: \"5a48d507-10c5-4dd8-bc92-c1759b43d298\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146904
+        "gn:id":13146904,
+        "ovtr:id":"5a48d507-10c5-4dd8-bc92-c1759b43d298"
     },
     "wof:country":"LV",
     "wof:geomhash":"834cc78aa6cd224d1a485e079ceac502",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039440,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bikaunieki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

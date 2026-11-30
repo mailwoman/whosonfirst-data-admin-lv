@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12004526: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12004526"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8267098566196: \"87e1fc8a-31a5-4440-9829-86babce4b957\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12004526
+        "gn:id":12004526,
+        "ovtr:id":"87e1fc8a-31a5-4440-9829-86babce4b957"
     },
     "wof:country":"LV",
     "wof:geomhash":"a7c915c1d1c9f2162c6c9e63e2b423ac",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037496,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dzerka\u013ci",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

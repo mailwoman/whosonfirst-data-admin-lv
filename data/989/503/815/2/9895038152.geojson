@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145608"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8700283183017: \"5ea971ba-1df2-464b-9429-cc9c12508894\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145608
+        "gn:id":13145608,
+        "ovtr:id":"5ea971ba-1df2-464b-9429-cc9c12508894"
     },
     "wof:country":"LV",
     "wof:geomhash":"1407fecc2b3171233187e034132ff9c9",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038152,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krievu Gorbuni",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

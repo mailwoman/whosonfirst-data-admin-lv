@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146479"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8930838506251: \"6199af49-c173-42c5-810f-009e4c5240eb\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146479
+        "gn:id":13146479,
+        "ovtr:id":"6199af49-c173-42c5-810f-009e4c5240eb"
     },
     "wof:country":"LV",
     "wof:geomhash":"50d61ecdfc372b37277ff7ff9c0c7e4d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039020,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lejas Kudi\u0146i",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

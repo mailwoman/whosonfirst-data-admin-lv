@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148010"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8585296360092: \"4c6caf84-cf9b-4a97-a354-43999dd85faa\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148010
+        "gn:id":13148010,
+        "ovtr:id":"4c6caf84-cf9b-4a97-a354-43999dd85faa"
     },
     "wof:country":"LV",
     "wof:geomhash":"90d5d82f293f635d7f89fe7f1dcc9612",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040531,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvedervecumi",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12005645: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12005645"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8608935076338: \"d01425fc-962a-4ab3-a641-73ddc38227db\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12005645
+        "gn:id":12005645,
+        "ovtr:id":"d01425fc-962a-4ab3-a641-73ddc38227db"
     },
     "wof:country":"LV",
     "wof:geomhash":"6f52bfe6aec38c049ce49333f09272e6",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037517,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lavrovka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

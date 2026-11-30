@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13456907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13456907"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8509638861400: \"5693dcd3-1d63-4afc-9ffb-41cdcf14edf3\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13456907
+        "gn:id":13456907,
+        "ovtr:id":"5693dcd3-1d63-4afc-9ffb-41cdcf14edf3"
     },
     "wof:country":"LV",
     "wof:geomhash":"edbf253a4026e5ab2d19668e82900c5d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041412,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"K\u013cavusala",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

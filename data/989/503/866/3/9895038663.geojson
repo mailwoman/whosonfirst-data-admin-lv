@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146120: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146120"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8193055146392: \"92a47b38-4e36-4a81-9773-6ea35fd6e508\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146120
+        "gn:id":13146120,
+        "ovtr:id":"92a47b38-4e36-4a81-9773-6ea35fd6e508"
     },
     "wof:country":"LV",
     "wof:geomhash":"73cd1ee207c642dff0a9f70e422ba732",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038663,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keibinieki",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

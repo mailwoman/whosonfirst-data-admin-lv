@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148863"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8624471714532: \"57c5c244-3b6a-4967-a090-6fa46cd6a93a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148863
+        "gn:id":13148863,
+        "ovtr:id":"57c5c244-3b6a-4967-a090-6fa46cd6a93a"
     },
     "wof:country":"LV",
     "wof:geomhash":"f75fa3597a0cc77b23e274937ab1c3c3",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041374,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u010codar\u0101ni",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"27.04667,56.11333,27.08667,56.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606120209593: \"18d0cd78-0ba6-4a24-97a6-ee553dd48e49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":457568
+        "gn:id":457568,
+        "ovtr:id":"18d0cd78-0ba6-4a24-97a6-ee553dd48e49"
     },
     "wof:country":"LV",
     "wof:geomhash":"40948335a7cff8f80d0496bd00082ac6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259924705,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazdzerkali",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

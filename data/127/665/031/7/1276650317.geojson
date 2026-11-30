@@ -27,6 +27,12 @@
     "lbl:bbox":"26.35646,56.53314,26.39646,56.57314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642862914411: \"eeaf1c33-e069-47b6-b728-884894038fda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":458371
+        "gn:id":458371,
+        "ovtr:id":"eeaf1c33-e069-47b6-b728-884894038fda"
     },
     "wof:country":"LV",
     "wof:geomhash":"b0cba16d95680df3f50619bb13cccc14",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276650317,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuzulini",
     "wof:parent_id":85685889,
     "wof:placetype":"locality",

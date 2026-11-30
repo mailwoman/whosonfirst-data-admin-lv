@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12005648: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12005648"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8961291041072: \"75506636-84a8-42e5-b5de-10bc24953926\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12005648
+        "gn:id":12005648,
+        "ovtr:id":"75506636-84a8-42e5-b5de-10bc24953926"
     },
     "wof:country":"LV",
     "wof:geomhash":"b8a197dea556187d414d6ff4a3af7b86",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037520,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bondarevka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

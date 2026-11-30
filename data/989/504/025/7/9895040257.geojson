@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147730"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8020345041918: \"b511b7d9-983f-4545-a232-1a0d566ae7cd\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147730
+        "gn:id":13147730,
+        "ovtr:id":"b511b7d9-983f-4545-a232-1a0d566ae7cd"
     },
     "wof:country":"LV",
     "wof:geomhash":"aaa34e8b9702b9a35e272f0449e5eb86",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040257,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lielie Muk\u0101ni",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

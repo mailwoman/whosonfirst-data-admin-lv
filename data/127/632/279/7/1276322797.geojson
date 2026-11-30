@@ -27,6 +27,12 @@
     "lbl:bbox":"26.30952,56.11418,26.34952,56.15418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561657123266: \"b577e856-c0eb-47f6-a35e-22a374254d15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460490
+        "gn:id":460490,
+        "ovtr:id":"b577e856-c0eb-47f6-a35e-22a374254d15"
     },
     "wof:country":"LV",
     "wof:geomhash":"d3a68659eb061e8b939e98fe3295229f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276322797,
-    "wof:lastmodified":1566598894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cukurini",
     "wof:parent_id":85685889,
     "wof:placetype":"locality",

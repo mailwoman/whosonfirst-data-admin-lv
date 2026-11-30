@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12009481: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12009481"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8419590718161: \"1e1861af-773e-4d33-9ec9-f384a93904de\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12009481
+        "gn:id":12009481,
+        "ovtr:id":"1e1861af-773e-4d33-9ec9-f384a93904de"
     },
     "wof:country":"LV",
     "wof:geomhash":"8b7fe2a40eecc2d1f85c155667797f67",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037697,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozub\u0113r\u017ei",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

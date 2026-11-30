@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147253"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8767994137886: \"bac2d78a-9890-4de0-b730-e57b611c2582\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147253
+        "gn:id":13147253,
+        "ovtr:id":"bac2d78a-9890-4de0-b730-e57b611c2582"
     },
     "wof:country":"LV",
     "wof:geomhash":"7b27a195e2eba515bf9e4b31cc94eceb",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039786,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Griu\u017einieki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"27.11743,56.31243,27.15743,56.35243",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593309284741: \"a8b936ef-7513-43e0-87a5-21b45dd81b3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":455374
+        "gn:id":455374,
+        "ovtr:id":"a8b936ef-7513-43e0-87a5-21b45dd81b3b"
     },
     "wof:country":"LV",
     "wof:geomhash":"df7e095ac253283996ddc7a4a2d03d18",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1243128019,
-    "wof:lastmodified":1566599111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solominka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

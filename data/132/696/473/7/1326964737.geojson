@@ -26,6 +26,12 @@
     "lbl:bbox":"20.98509,56.33503,21.02509,56.37503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550538683258: \"8e27365f-35ec-4d28-9a34-522cd23b874a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":458764
+        "gn:id":458764,
+        "ovtr:id":"8e27365f-35ec-4d28-9a34-522cd23b874a"
     },
     "wof:country":"LV",
     "wof:geomhash":"8e0938cf88d5ad65ca159685040d94c0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326964737,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klampjuciems",
     "wof:parent_id":9895008381,
     "wof:placetype":"locality",

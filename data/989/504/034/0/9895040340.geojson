@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147815: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147815"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8475229206286: \"6f1ff255-00fa-4a8c-92c1-0876865eafd5\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147815
+        "gn:id":13147815,
+        "ovtr:id":"6f1ff255-00fa-4a8c-92c1-0876865eafd5"
     },
     "wof:country":"LV",
     "wof:geomhash":"716765a0e002b27e8cc8422952af3f3f",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040340,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ezernieki",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

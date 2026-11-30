@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146702"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8337994750884: \"e119c809-3ed7-4dce-b2e4-9b5e9f09504b\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146702
+        "gn:id":13146702,
+        "ovtr:id":"e119c809-3ed7-4dce-b2e4-9b5e9f09504b"
     },
     "wof:country":"LV",
     "wof:geomhash":"6c4d031f46f5312d3601cea9e1b007ed",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039241,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Locinieki",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

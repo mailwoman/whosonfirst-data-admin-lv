@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146692: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146692"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8440762452905: \"75808ca1-f822-4bf6-81c3-84a8a51e2e1c\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146692
+        "gn:id":13146692,
+        "ovtr:id":"75808ca1-f822-4bf6-81c3-84a8a51e2e1c"
     },
     "wof:country":"LV",
     "wof:geomhash":"f5c7148d19ffdf6cf357e18ece723f29",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039231,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bern\u0101ni",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

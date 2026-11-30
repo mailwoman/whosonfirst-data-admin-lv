@@ -27,6 +27,12 @@
     "lbl:bbox":"27.38175,55.8906,27.42175,55.9306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059852695435: \"e145aea6-5a10-477d-9e8a-0d0ec721257f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":458392
+        "gn:id":458392,
+        "ovtr:id":"e145aea6-5a10-477d-9e8a-0d0ec721257f"
     },
     "wof:country":"LV",
     "wof:geomhash":"f17018e5c26f8bcf7d9f3ca6cd1cfbed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259963267,
-    "wof:lastmodified":1566599138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurpnieki",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"27.81129,56.80888,27.85129,56.84888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890171411012: \"d13b761c-950e-4fe2-8f1d-9c4891164eb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460381
+        "gn:id":460381,
+        "ovtr:id":"d13b761c-950e-4fe2-8f1d-9c4891164eb5"
     },
     "wof:country":"LV",
     "wof:geomhash":"397c434d90267c52d58a18dbffdb4bd8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343624043,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Degusava",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

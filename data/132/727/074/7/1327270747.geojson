@@ -27,6 +27,12 @@
     "lbl:bbox":"20.98511,56.41814,21.02511,56.45814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426873377655: \"91a64e08-a8c9-4b34-adac-f764ccef0353\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460610
+        "gn:id":460610,
+        "ovtr:id":"91a64e08-a8c9-4b34-adac-f764ccef0353"
     },
     "wof:country":"LV",
     "wof:geomhash":"31cc4f59fa17379fcdc53778c0e5eed0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327270747,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cenkoni",
     "wof:parent_id":9895008381,
     "wof:placetype":"locality",

@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12005709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12005709"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8984920036732: \"082305a9-8d3c-4a59-aeb7-f9299b73b604\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12005709
+        "gn:id":12005709,
+        "ovtr:id":"082305a9-8d3c-4a59-aeb7-f9299b73b604"
     },
     "wof:country":"LV",
     "wof:geomhash":"b0bccecabf263298a6c5b11f38102454",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037557,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dovidovka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145418: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145418"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8409674213797: \"207b36e6-3886-478b-b7c6-c7f15b3f4c9f\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145418
+        "gn:id":13145418,
+        "ovtr:id":"207b36e6-3886-478b-b7c6-c7f15b3f4c9f"
     },
     "wof:country":"LV",
     "wof:geomhash":"c31abf63806af49c8808f2c9affa7cd1",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037964,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u010cerpinski",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

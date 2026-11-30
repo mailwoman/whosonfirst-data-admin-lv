@@ -27,6 +27,12 @@
     "lbl:bbox":"26.56437,56.16371,26.60437,56.20371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297991994715: \"14076489-c655-41ed-b655-4950e39f8a7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460862
+        "gn:id":460862,
+        "ovtr:id":"14076489-c655-41ed-b655-4950e39f8a7b"
     },
     "wof:country":"LV",
     "wof:geomhash":"51eafe04f7e732268dd86cee135a8931",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225875579,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brokovski",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

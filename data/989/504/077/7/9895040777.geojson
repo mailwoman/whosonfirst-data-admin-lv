@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148258: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148258"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8596402116373: \"011f5c8b-4571-4578-9e74-3038e724b1c6\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148258
+        "gn:id":13148258,
+        "ovtr:id":"011f5c8b-4571-4578-9e74-3038e724b1c6"
     },
     "wof:country":"LV",
     "wof:geomhash":"61711e12747da911a53219d215082a63",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040777,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kloneitis",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"27.17067,57.17835,27.21067,57.21835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589879894773: \"a2deceb9-962b-4d76-8af2-c67c10180d8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460815
+        "gn:id":460815,
+        "ovtr:id":"a2deceb9-962b-4d76-8af2-c67c10180d8e"
     },
     "wof:country":"LV",
     "wof:geomhash":"60fee4260997bdd0ff7f4b1aa0791c23",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1276885291,
-    "wof:lastmodified":1566598879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Briedisi",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

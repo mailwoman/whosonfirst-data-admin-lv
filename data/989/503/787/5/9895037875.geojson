@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145328: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145328"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8705043561889: \"a0291512-fc55-4124-a132-85b6b6d199ff\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145328
+        "gn:id":13145328,
+        "ovtr:id":"a0291512-fc55-4124-a132-85b6b6d199ff"
     },
     "wof:country":"LV",
     "wof:geomhash":"276c64aa287eeaf9d76e904113f31044",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037875,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kauparnieki",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

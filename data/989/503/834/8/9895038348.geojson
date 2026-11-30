@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145804: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145804"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8715676592560: \"ab93c392-fd67-414e-b1aa-35ec1c9c3a5a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145804
+        "gn:id":13145804,
+        "ovtr:id":"ab93c392-fd67-414e-b1aa-35ec1c9c3a5a"
     },
     "wof:country":"LV",
     "wof:geomhash":"f6ceca16855003e75a21c73fd9d79288",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038348,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Robe\u017enieki",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145669"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8800561473417: \"63d7ee62-cb76-4bfe-a89b-28aa953556dc\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145669
+        "gn:id":13145669,
+        "ovtr:id":"63d7ee62-cb76-4bfe-a89b-28aa953556dc"
     },
     "wof:country":"LV",
     "wof:geomhash":"002232caab241c23f3d639551d02bd9c",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038213,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akmen\u012b\u0161i",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

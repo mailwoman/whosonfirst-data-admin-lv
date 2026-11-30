@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148378"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8374090963639: \"c419cf65-2106-4270-a54c-a10d624e16f2\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148378
+        "gn:id":13148378,
+        "ovtr:id":"c419cf65-2106-4270-a54c-a10d624e16f2"
     },
     "wof:country":"LV",
     "wof:geomhash":"0423bd25606c5343f49a16af7e280f2f",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040895,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idzepole",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

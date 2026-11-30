@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148548: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148548"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8136291808392: \"0035f019-556a-4d6b-b3b5-abfbec4278d4\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148548
+        "gn:id":13148548,
+        "ovtr:id":"0035f019-556a-4d6b-b3b5-abfbec4278d4"
     },
     "wof:country":"LV",
     "wof:geomhash":"8b3d234098513d67a39425850eb3520d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041063,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dunti\u0161\u0137i",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

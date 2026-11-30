@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148651: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148651"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8218541673959: \"bbb50c26-a460-4402-afa4-20654090c068\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148651
+        "gn:id":13148651,
+        "ovtr:id":"bbb50c26-a460-4402-afa4-20654090c068"
     },
     "wof:country":"LV",
     "wof:geomhash":"f8d7032a4d3f33a7a0967d69f9eb7395",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041165,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Latvie\u0161u Balb\u0101r\u017ei",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

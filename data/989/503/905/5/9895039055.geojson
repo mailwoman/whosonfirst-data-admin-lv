@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146514: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146514"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8587023196086: \"ccb739c5-f072-478e-ad5f-104f4f1ffb56\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146514
+        "gn:id":13146514,
+        "ovtr:id":"ccb739c5-f072-478e-ad5f-104f4f1ffb56"
     },
     "wof:country":"LV",
     "wof:geomhash":"d57e877fdcb83f00b6623decb96a5ba2",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039055,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galdi\u0161eva",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

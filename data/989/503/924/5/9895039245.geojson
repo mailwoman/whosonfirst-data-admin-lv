@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146707"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8456537591340: \"628f60a6-4ac3-4c38-a24f-c2335facbe74\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146707
+        "gn:id":13146707,
+        "ovtr:id":"628f60a6-4ac3-4c38-a24f-c2335facbe74"
     },
     "wof:country":"LV",
     "wof:geomhash":"1295963265dc8f57ba27d4f74b6df8f8",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039245,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"I\u010daunieki",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147506: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147506"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8429963140535: \"8e01d2b8-5afd-44fa-85dd-71882460cc3e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147506
+        "gn:id":13147506,
+        "ovtr:id":"8e01d2b8-5afd-44fa-85dd-71882460cc3e"
     },
     "wof:country":"LV",
     "wof:geomhash":"30c8fd8836f0844dc34c16ce4486dc64",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040035,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gail\u012b\u0161i",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

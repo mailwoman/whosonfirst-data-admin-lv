@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148831"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8944109660823: \"7f84fe3c-2a74-4d24-a541-32a2671dac4a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148831
+        "gn:id":13148831,
+        "ovtr:id":"7f84fe3c-2a74-4d24-a541-32a2671dac4a"
     },
     "wof:country":"LV",
     "wof:geomhash":"e6f2cafdffe0eb11e301d76a8bc20b6d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041342,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Er\u017eepole",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148139"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8131937380997: \"1709a346-ab64-460b-8968-b2af85a08431\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148139
+        "gn:id":13148139,
+        "ovtr:id":"1709a346-ab64-460b-8968-b2af85a08431"
     },
     "wof:country":"LV",
     "wof:geomhash":"b51e0bafad92e2266b6263074e36ffd3",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040659,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap\u0161ukalns",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

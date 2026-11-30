@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148648: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148648"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8492555345343: \"43b71af1-5c64-4b91-b8e7-613fa856df30\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148648
+        "gn:id":13148648,
+        "ovtr:id":"43b71af1-5c64-4b91-b8e7-613fa856df30"
     },
     "wof:country":"LV",
     "wof:geomhash":"4f58c29794507fce62ad3973577a68b7",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041162,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasaverina",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

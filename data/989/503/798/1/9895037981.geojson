@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145435"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8360725999295: \"b21250fc-dbb0-4439-86ec-48df2863069b\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145435
+        "gn:id":13145435,
+        "ovtr:id":"b21250fc-dbb0-4439-86ec-48df2863069b"
     },
     "wof:country":"LV",
     "wof:geomhash":"9dee0c9271920867726b07fc7afa8054",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037981,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondavn\u012bki",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

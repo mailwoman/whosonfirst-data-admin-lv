@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148634"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8367078202972: \"0bbb2436-5c9a-4948-8ee6-8cb742ad7558\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148634
+        "gn:id":13148634,
+        "ovtr:id":"0bbb2436-5c9a-4948-8ee6-8cb742ad7558"
     },
     "wof:country":"LV",
     "wof:geomhash":"ccbc98f097515096f590f8e20cf19f30",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041148,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazie Orie\u0161i",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

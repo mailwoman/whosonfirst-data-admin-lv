@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147917"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8360824449255: \"01ae5c8e-537c-4640-a663-fed1983ed2e9\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147917
+        "gn:id":13147917,
+        "ovtr:id":"01ae5c8e-537c-4640-a663-fed1983ed2e9"
     },
     "wof:country":"LV",
     "wof:geomhash":"ddc2ef9ebce6eab70aef910030226042",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040440,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lauzinieki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

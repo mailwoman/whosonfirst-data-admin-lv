@@ -28,6 +28,12 @@
     "lbl:bbox":"27.93806,56.19835,27.97806,56.23835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976562342259: \"4f277d76-aae8-4be4-b0c8-a2a4b1a67862\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":461473
+        "gn:id":461473,
+        "ovtr:id":"4f277d76-aae8-4be4-b0c8-a2a4b1a67862"
     },
     "wof:country":"LV",
     "wof:geomhash":"260e693f3ba431f49456d4a217dee8f1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310168009,
-    "wof:lastmodified":1566599022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Annapole",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

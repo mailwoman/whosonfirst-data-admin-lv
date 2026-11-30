@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148242"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8496968555286: \"5b3e1ae0-07c1-42d0-9050-6bf34ad53e41\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148242
+        "gn:id":13148242,
+        "ovtr:id":"5b3e1ae0-07c1-42d0-9050-6bf34ad53e41"
     },
     "wof:country":"LV",
     "wof:geomhash":"c755b4aef2785b87d1a9a395ede3e883",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040761,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gardrivie\u0161i",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145389"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8764933025477: \"a2736da5-7140-440a-8d54-6f68046601c7\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145389
+        "gn:id":13145389,
+        "ovtr:id":"a2736da5-7140-440a-8d54-6f68046601c7"
     },
     "wof:country":"LV",
     "wof:geomhash":"eb5ea9b26fc9b4179ad92d75088d73a5",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037935,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aizupie\u0161i",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

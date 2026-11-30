@@ -27,6 +27,12 @@
     "lbl:bbox":"27.26794,57.00128,27.30794,57.04128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875427353206: \"c0bb5325-88ed-4385-9221-fcf769a24488\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":458607
+        "gn:id":458607,
+        "ovtr:id":"c0bb5325-88ed-4385-9221-fcf769a24488"
     },
     "wof:country":"LV",
     "wof:geomhash":"d134e0bf6d5fa5857cccbaca90ec37b3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276694039,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kraukleva",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

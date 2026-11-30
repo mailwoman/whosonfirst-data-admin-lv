@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145452"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8367481782954: \"43234bba-6662-48ef-acc0-b7f3377f8faa\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145452
+        "gn:id":13145452,
+        "ovtr:id":"43234bba-6662-48ef-acc0-b7f3377f8faa"
     },
     "wof:country":"LV",
     "wof:geomhash":"b6dc7493756b60a0ec2448297673a89e",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037998,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u010cirvolnieki",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

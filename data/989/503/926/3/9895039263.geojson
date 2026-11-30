@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146725: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146725"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8187187412134: \"ffac62fd-432b-44c5-98a1-375607180ac6\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146725
+        "gn:id":13146725,
+        "ovtr:id":"ffac62fd-432b-44c5-98a1-375607180ac6"
     },
     "wof:country":"LV",
     "wof:geomhash":"9d4fd2f6f8a05ede202bb24b2a6868db",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039263,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurinova",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

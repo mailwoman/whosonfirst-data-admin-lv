@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147791: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147791"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8585646626433: \"3cc207af-5e6f-4511-abd0-76e286d88571\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147791
+        "gn:id":13147791,
+        "ovtr:id":"3cc207af-5e6f-4511-abd0-76e286d88571"
     },
     "wof:country":"LV",
     "wof:geomhash":"2efe80883a5ac9b10583d86cc465f1f0",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040316,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaudzemi",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

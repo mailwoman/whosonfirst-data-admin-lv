@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147208"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8203146101291: \"e051c0bf-da31-4046-b360-f3a645e2dde3\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147208
+        "gn:id":13147208,
+        "ovtr:id":"e051c0bf-da31-4046-b360-f3a645e2dde3"
     },
     "wof:country":"LV",
     "wof:geomhash":"4691caf3bb41180e3c81418859eecb32",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039741,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koveri\u0161ki",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

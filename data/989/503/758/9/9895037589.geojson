@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12006737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12006737"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8935158905593: \"eae7c994-4e9c-498c-a74d-d369c1b3cf60\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12006737
+        "gn:id":12006737,
+        "ovtr:id":"eae7c994-4e9c-498c-a74d-d369c1b3cf60"
     },
     "wof:country":"LV",
     "wof:geomhash":"6c1282a1275a69970660f130263a67c5",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037589,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Drebein\u012bki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

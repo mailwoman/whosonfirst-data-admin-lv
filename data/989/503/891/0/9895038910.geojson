@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146369"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8277632641124: \"34fd9de7-b219-40d4-9418-8930dd1ee01e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146369
+        "gn:id":13146369,
+        "ovtr:id":"34fd9de7-b219-40d4-9418-8930dd1ee01e"
     },
     "wof:country":"LV",
     "wof:geomhash":"9117d546bab8a06e4635543d565eb40e",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038910,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garvacainieki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

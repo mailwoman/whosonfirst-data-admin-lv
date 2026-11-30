@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145949: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145949"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8389333224635: \"f3424d0e-5ace-427d-a343-6ea761aba61c\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145949
+        "gn:id":13145949,
+        "ovtr:id":"f3424d0e-5ace-427d-a343-6ea761aba61c"
     },
     "wof:country":"LV",
     "wof:geomhash":"24ce7de6458763bc17cbd4d77bb515fa",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038493,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dublinieki",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

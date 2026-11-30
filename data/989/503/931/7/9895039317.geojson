@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146780: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146780"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8618277934830: \"6949c0e9-f7e4-4203-8610-983edf7473fb\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146780
+        "gn:id":13146780,
+        "ovtr:id":"6949c0e9-f7e4-4203-8610-983edf7473fb"
     },
     "wof:country":"LV",
     "wof:geomhash":"7c165db1e4623cb125796cae618dacc3",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039317,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malnusala",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

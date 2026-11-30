@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146146"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8204692052016: \"55717918-ec36-4053-8088-8bfec7a6639d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146146
+        "gn:id":13146146,
+        "ovtr:id":"55717918-ec36-4053-8088-8bfec7a6639d"
     },
     "wof:country":"LV",
     "wof:geomhash":"5e493ae6b295a00c834bd2a787591a1c",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038688,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalna Japini",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

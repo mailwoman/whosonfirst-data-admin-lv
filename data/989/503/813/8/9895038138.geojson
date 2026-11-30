@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145593: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145593"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8907344761631: \"2a817802-f6a4-4efd-a3f7-dea2ba41d4b1\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145593
+        "gn:id":13145593,
+        "ovtr:id":"2a817802-f6a4-4efd-a3f7-dea2ba41d4b1"
     },
     "wof:country":"LV",
     "wof:geomhash":"20f5ff8a43586745c19198d106af2629",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038138,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aizpurie\u0161i",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

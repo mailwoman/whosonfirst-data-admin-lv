@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148195"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8909066528295: \"56adfe1c-0744-4413-9e65-1d597220904a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148195
+        "gn:id":13148195,
+        "ovtr:id":"56adfe1c-0744-4413-9e65-1d597220904a"
     },
     "wof:country":"LV",
     "wof:geomhash":"f0b7c4af30c5cea081e195576cf74e5f",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040714,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lauku \u013b\u0101peri",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146150"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8050892477367: \"83db8287-1800-4e57-a9c9-31163f8ca363\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146150
+        "gn:id":13146150,
+        "ovtr:id":"83db8287-1800-4e57-a9c9-31163f8ca363"
     },
     "wof:country":"LV",
     "wof:geomhash":"cddc5ae4c4510bee40b23fc841bea18d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038692,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jauns\u0113ta",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

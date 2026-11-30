@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148765: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148765"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8491312758007: \"b263e81c-2aeb-463b-b14d-a1afd1f08286\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148765
+        "gn:id":13148765,
+        "ovtr:id":"b263e81c-2aeb-463b-b14d-a1afd1f08286"
     },
     "wof:country":"LV",
     "wof:geomhash":"19314b8001e3bf335f075290dc51e7d9",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041276,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Livzin\u012bki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

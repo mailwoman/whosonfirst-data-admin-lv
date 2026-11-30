@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145301: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145301"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8781020566661: \"a5a0257f-9318-4775-bc4c-b7d036c55cd8\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145301
+        "gn:id":13145301,
+        "ovtr:id":"a5a0257f-9318-4775-bc4c-b7d036c55cd8"
     },
     "wof:country":"LV",
     "wof:geomhash":"9fa9a125c3dd4cd67099ffdddfb93d18",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037848,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"M\u0101mulnieki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

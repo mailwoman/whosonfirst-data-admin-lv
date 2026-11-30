@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146688: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146688"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8857934809590: \"733688ab-25a8-4396-aadb-eff967c28ffe\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146688
+        "gn:id":13146688,
+        "ovtr:id":"733688ab-25a8-4396-aadb-eff967c28ffe"
     },
     "wof:country":"LV",
     "wof:geomhash":"e9a75c99a61f77b43b62f40220340632",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039227,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaunie Stupe\u013ci\u0161\u0137i",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

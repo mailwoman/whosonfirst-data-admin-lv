@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145530: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145530"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8096746009171: \"1463e2af-9057-412e-9855-53b43189a3cd\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145530
+        "gn:id":13145530,
+        "ovtr:id":"1463e2af-9057-412e-9855-53b43189a3cd"
     },
     "wof:country":"LV",
     "wof:geomhash":"2a64f6e7e91948dde12badba02bf5739",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038076,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gr\u012bvgals",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

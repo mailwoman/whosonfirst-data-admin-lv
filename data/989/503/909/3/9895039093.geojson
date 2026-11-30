@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146552: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146552"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8696280924456: \"a9dba594-df38-4f52-aafd-eb629b7dcb73\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146552
+        "gn:id":13146552,
+        "ovtr:id":"a9dba594-df38-4f52-aafd-eb629b7dcb73"
     },
     "wof:country":"LV",
     "wof:geomhash":"f4d0cb16454827610a8ef0146e3cd3f0",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039093,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazie \u0160kipori",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

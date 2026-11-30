@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147558: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147558"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8609879804698: \"d2344a17-3927-4532-a9a6-44ff96fd3893\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147558
+        "gn:id":13147558,
+        "ovtr:id":"d2344a17-3927-4532-a9a6-44ff96fd3893"
     },
     "wof:country":"LV",
     "wof:geomhash":"7a36642c90e323352981f5bac3355eb5",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040086,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lielie Onzu\u013ci",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

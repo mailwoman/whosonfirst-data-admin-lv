@@ -28,6 +28,12 @@
     "lbl:bbox":"27.30231,57.12518,27.34231,57.16518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150544381533: \"c0ca7ff3-c435-47d1-9239-76bce2f0d666\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460040
+        "gn:id":460040,
+        "ovtr:id":"c0ca7ff3-c435-47d1-9239-76bce2f0d666"
     },
     "wof:country":"LV",
     "wof:geomhash":"729699a5b4f3c00a44ad732188229ca5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226254485,
-    "wof:lastmodified":1566599185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elksnava",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146141: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146141"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8181187299841: \"39a5f98b-c475-44a2-8795-f92a79e97964\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146141
+        "gn:id":13146141,
+        "ovtr:id":"39a5f98b-c475-44a2-8795-f92a79e97964"
     },
     "wof:country":"LV",
     "wof:geomhash":"0eaacae3810b384de4f38dc90f1a64be",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038683,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"B\u013caide\u013ci",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

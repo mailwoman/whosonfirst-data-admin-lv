@@ -27,6 +27,12 @@
     "lbl:bbox":"27.06403,56.82962,27.10403,56.86962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197648500830: \"57a13257-37e1-4c2b-a39e-35aedfdc0780\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":461011
+        "gn:id":461011,
+        "ovtr:id":"57a13257-37e1-4c2b-a39e-35aedfdc0780"
     },
     "wof:country":"LV",
     "wof:geomhash":"97445c09d07b59bcc77162bd90d1b276",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327243163,
-    "wof:lastmodified":1566598725,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berzpils",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

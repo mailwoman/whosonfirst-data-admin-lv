@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145453"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8812116427810: \"cc019e20-823a-454f-be32-14f958d10831\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145453
+        "gn:id":13145453,
+        "ovtr:id":"cc019e20-823a-454f-be32-14f958d10831"
     },
     "wof:country":"LV",
     "wof:geomhash":"d1f8c781bbbed636389b2034bc563e0f",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037999,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Denicova",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"27.44464,57.23197,27.48464,57.27197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633524930753: \"0bfb3b44-f5a6-4db3-9de2-847bdf3964dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":455201
+        "gn:id":455201,
+        "ovtr:id":"0bfb3b44-f5a6-4db3-9de2-847bdf3964dd"
     },
     "wof:country":"LV",
     "wof:geomhash":"ccb162fd12c10b26455c3f3efe37c9e6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226244631,
-    "wof:lastmodified":1566599192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maksinava Strauti",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

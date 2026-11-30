@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145635"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8032353452703: \"72816660-1fdb-4c1d-b96c-3388de00c4ec\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145635
+        "gn:id":13145635,
+        "ovtr:id":"72816660-1fdb-4c1d-b96c-3388de00c4ec"
     },
     "wof:country":"LV",
     "wof:geomhash":"8a3c97512020ca8d481b0bffaa5d20e4",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038179,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Feldgofa",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

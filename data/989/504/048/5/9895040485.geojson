@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147963: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147963"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8200421633131: \"6df06f66-7622-41e0-b0be-c186f412652b\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147963
+        "gn:id":13147963,
+        "ovtr:id":"6df06f66-7622-41e0-b0be-c186f412652b"
     },
     "wof:country":"LV",
     "wof:geomhash":"de7d7c3bf1d6ca3768b2058b0dbfbd72",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040485,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garkolni",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

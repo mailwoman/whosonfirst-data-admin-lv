@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12008896: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12008896"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8238771884280: \"474acd05-d1cd-4b7c-9293-d79c231d365a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12008896
+        "gn:id":12008896,
+        "ovtr:id":"474acd05-d1cd-4b7c-9293-d79c231d365a"
     },
     "wof:country":"LV",
     "wof:geomhash":"d1aa901e816132a27dbf80440a7c7cee",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037671,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blanti\u0146a",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

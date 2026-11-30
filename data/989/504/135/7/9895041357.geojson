@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148846"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8263851345977: \"d07b8fe3-e5a4-4890-a06a-f06063ed3d5e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148846
+        "gn:id":13148846,
+        "ovtr:id":"d07b8fe3-e5a4-4890-a06a-f06063ed3d5e"
     },
     "wof:country":"LV",
     "wof:geomhash":"341a65d2b8834d2e777b7dcc6eccffe7",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041357,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gajev\u0101 Cege\u013c\u0146a",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

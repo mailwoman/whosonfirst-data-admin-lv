@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12485470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12485470"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8559602551116: \"a0d851b4-198b-4d00-85b2-420b9831b80a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12485470
+        "gn:id":12485470,
+        "ovtr:id":"a0d851b4-198b-4d00-85b2-420b9831b80a"
     },
     "wof:country":"LV",
     "wof:geomhash":"7cadabebbdfeae4f9de81f9fde00af20",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037786,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aleksandrovo",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

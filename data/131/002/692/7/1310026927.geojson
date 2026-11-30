@@ -27,6 +27,12 @@
     "lbl:bbox":"26.77364,56.01726,26.81364,56.05726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287656968845: \"f2a732cc-9a93-4c97-85bb-c0a8e3b5c548\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":457627
+        "gn:id":457627,
+        "ovtr:id":"f2a732cc-9a93-4c97-85bb-c0a8e3b5c548"
     },
     "wof:country":"LV",
     "wof:geomhash":"5a7ee4a8da88ddf343d87147d75a519c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310026927,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maskovska",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

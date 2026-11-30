@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147498: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147498"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8147422492705: \"afe878e3-f00d-44b6-9b77-fa80f844990f\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147498
+        "gn:id":13147498,
+        "ovtr:id":"afe878e3-f00d-44b6-9b77-fa80f844990f"
     },
     "wof:country":"LV",
     "wof:geomhash":"07a4fa98bc20ebb7b0e0bf95146970d1",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040027,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cepernieki",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

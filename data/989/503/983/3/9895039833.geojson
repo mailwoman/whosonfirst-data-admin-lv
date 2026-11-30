@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147301: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147301"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8465945061070: \"13acf633-94ce-4781-a3cb-631b46947d2c\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147301
+        "gn:id":13147301,
+        "ovtr:id":"13acf633-94ce-4781-a3cb-631b46947d2c"
     },
     "wof:country":"LV",
     "wof:geomhash":"3b2d07f954109895c2d1c1bf2567d509",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039833,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beirupurvs",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146693"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8114669941720: \"91564367-f5d8-4919-a94b-fe89614fd32a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146693
+        "gn:id":13146693,
+        "ovtr:id":"91564367-f5d8-4919-a94b-fe89614fd32a"
     },
     "wof:country":"LV",
     "wof:geomhash":"40562323ebd7fc2acc42a851db333915",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039232,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dzerka\u013ci",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147555: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147555"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8877600003939: \"46ee69cb-6a81-48c7-8b83-e0e763b12f4d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147555
+        "gn:id":13147555,
+        "ovtr:id":"46ee69cb-6a81-48c7-8b83-e0e763b12f4d"
     },
     "wof:country":"LV",
     "wof:geomhash":"c620d7bebfef77812284f17760e46eb5",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040083,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grabav\u0161\u010dizna",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

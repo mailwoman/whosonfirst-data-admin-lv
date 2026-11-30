@@ -27,6 +27,12 @@
     "lbl:bbox":"26.45568,55.98203,26.49568,56.02203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281879671310: \"91ae5a83-af24-4232-aff4-f1f55c3f864a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":456510
+        "gn:id":456510,
+        "ovtr:id":"91ae5a83-af24-4232-aff4-f1f55c3f864a"
     },
     "wof:country":"LV",
     "wof:geomhash":"e24ffbc489eec9056342e0790c863974",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276648073,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Priedrieki",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

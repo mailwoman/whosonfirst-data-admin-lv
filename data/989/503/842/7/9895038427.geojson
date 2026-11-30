@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145883"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8838436961731: \"4cae2605-36be-4571-8999-183114ce917f\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145883
+        "gn:id":13145883,
+        "ovtr:id":"4cae2605-36be-4571-8999-183114ce917f"
     },
     "wof:country":"LV",
     "wof:geomhash":"fd17775a0904c5fc8aaeaae350ac88bc",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038427,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aprobavci",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

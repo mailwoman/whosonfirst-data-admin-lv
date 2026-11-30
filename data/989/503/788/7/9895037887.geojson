@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145340"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8492826481582: \"b5514acb-1dd5-48e6-8346-dcc54fa98a29\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145340
+        "gn:id":13145340,
+        "ovtr:id":"b5514acb-1dd5-48e6-8346-dcc54fa98a29"
     },
     "wof:country":"LV",
     "wof:geomhash":"b7427f0e4d449258cb33db1a1840b7e0",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037887,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baldeni\u0161ki",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

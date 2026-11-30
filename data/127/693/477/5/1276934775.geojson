@@ -27,6 +27,12 @@
     "lbl:bbox":"27.55259,56.26772,27.59259,56.30772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648121232153: \"adf24bf7-9adf-4638-a4ae-bcd0c6fcab16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460818
+        "gn:id":460818,
+        "ovtr:id":"adf24bf7-9adf-4638-a4ae-bcd0c6fcab16"
     },
     "wof:country":"LV",
     "wof:geomhash":"7e12c805c25d14fe3b2060ff316d6864",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276934775,
-    "wof:lastmodified":1566598893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bridiski",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

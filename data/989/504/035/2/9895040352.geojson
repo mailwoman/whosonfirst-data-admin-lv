@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147827: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147827"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8255881773882: \"7b0fd1aa-6b51-4541-8341-7ab7fd551aa6\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147827
+        "gn:id":13147827,
+        "ovtr:id":"7b0fd1aa-6b51-4541-8341-7ab7fd551aa6"
     },
     "wof:country":"LV",
     "wof:geomhash":"3b1063076485441d82d449d5f3bf4e8e",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040352,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lejas Boli\u0146i",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148762: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148762"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8043604434814: \"3e86b654-41b0-4af0-9298-e1e6cd1366a7\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148762
+        "gn:id":13148762,
+        "ovtr:id":"3e86b654-41b0-4af0-9298-e1e6cd1366a7"
     },
     "wof:country":"LV",
     "wof:geomhash":"f68705a6238e23db59e6c5e683b265df",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041273,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karitoni",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

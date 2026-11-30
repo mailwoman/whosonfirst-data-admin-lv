@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146981"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8689868122864: \"74af6515-751c-4a9c-9845-400729ad756a\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146981
+        "gn:id":13146981,
+        "ovtr:id":"74af6515-751c-4a9c-9845-400729ad756a"
     },
     "wof:country":"LV",
     "wof:geomhash":"f1032a3df14ff6c74ebc21105e85bb75",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039516,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lielie Dzerka\u013ci",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

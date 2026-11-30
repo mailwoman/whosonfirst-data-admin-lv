@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145468: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145468"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8838632755942: \"47fd5208-63dd-4c3b-b5a3-a05c5820ee50\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145468
+        "gn:id":13145468,
+        "ovtr:id":"47fd5208-63dd-4c3b-b5a3-a05c5820ee50"
     },
     "wof:country":"LV",
     "wof:geomhash":"91dfce265f0abea49594784a6180efe5",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038014,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alksnie\u0161i",
     "wof:parent_id":85685943,
     "wof:placetype":"locality",

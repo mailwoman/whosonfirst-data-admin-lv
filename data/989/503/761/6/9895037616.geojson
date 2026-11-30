@@ -46,6 +46,10 @@
             "citation":"GeoNames row 12008764: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12008764"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8805922838213: \"5861cc6c-227d-4eac-9b87-0e7a84790db5\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12008764
+        "gn:id":12008764,
+        "ovtr:id":"5861cc6c-227d-4eac-9b87-0e7a84790db5"
     },
     "wof:country":"LV",
     "wof:geomhash":"7dec3690aa00f6ca5c88281ccd6f3c1b",
@@ -70,7 +75,7 @@
         }
     ],
     "wof:id":9895037616,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelasovka",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

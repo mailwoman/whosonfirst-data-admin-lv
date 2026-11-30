@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146361: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146361"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8867713548768: \"7f0ca54d-dc5f-41a7-8495-747c30d94bdf\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146361
+        "gn:id":13146361,
+        "ovtr:id":"7f0ca54d-dc5f-41a7-8495-747c30d94bdf"
     },
     "wof:country":"LV",
     "wof:geomhash":"985d15a4d314868a5bbcfa8b42cbc649",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038902,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gar\u0101 Sala",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

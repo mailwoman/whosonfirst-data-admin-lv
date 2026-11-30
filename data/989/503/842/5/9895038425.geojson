@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145881"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8904479765129: \"2cc9e50e-b327-4cec-b715-9030cda2ce83\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145881
+        "gn:id":13145881,
+        "ovtr:id":"2cc9e50e-b327-4cec-b715-9030cda2ce83"
     },
     "wof:country":"LV",
     "wof:geomhash":"84302272724146244962b040ce5d12d0",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038425,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lielie Vaideri",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

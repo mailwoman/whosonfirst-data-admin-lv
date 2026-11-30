@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145330"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8468688602597: \"e67482ba-65c7-413a-b9d8-bf9bbc4c9650\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145330
+        "gn:id":13145330,
+        "ovtr:id":"e67482ba-65c7-413a-b9d8-bf9bbc4c9650"
     },
     "wof:country":"LV",
     "wof:geomhash":"73a0667d21898b980275f2842b44052d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037877,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daugavie\u0161i",
     "wof:parent_id":85685929,
     "wof:placetype":"locality",

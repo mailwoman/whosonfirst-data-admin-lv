@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146165"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8113702731652: \"1448b110-6e7c-4220-a242-3656bb8fc146\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146165
+        "gn:id":13146165,
+        "ovtr:id":"1448b110-6e7c-4220-a242-3656bb8fc146"
     },
     "wof:country":"LV",
     "wof:geomhash":"7516af35fa291b347380d4024a66fc6f",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038707,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ka\u013cv\u012b\u0161i",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

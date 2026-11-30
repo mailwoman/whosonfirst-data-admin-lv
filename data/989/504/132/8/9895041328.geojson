@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148817: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148817"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8115964474359: \"221e7b87-01c6-48ed-9971-822694191ba1\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148817
+        "gn:id":13148817,
+        "ovtr:id":"221e7b87-01c6-48ed-9971-822694191ba1"
     },
     "wof:country":"LV",
     "wof:geomhash":"624990676eff0b3a22647632af0bf200",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041328,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kva\u0161\u0146eva",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

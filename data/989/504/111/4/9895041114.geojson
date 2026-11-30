@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148600: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148600"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8086218926072: \"d8b629a9-388c-43c1-b57b-a61d9fec349d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148600
+        "gn:id":13148600,
+        "ovtr:id":"d8b629a9-388c-43c1-b57b-a61d9fec349d"
     },
     "wof:country":"LV",
     "wof:geomhash":"a465cc498b8619e60efa304e14e3c35d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041114,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damb\u012b\u0161i",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

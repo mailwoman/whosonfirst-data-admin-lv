@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145965"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8654990702146: \"b4d6fd2d-a21f-4e19-a98d-fcfb709a77f3\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145965
+        "gn:id":13145965,
+        "ovtr:id":"b4d6fd2d-a21f-4e19-a98d-fcfb709a77f3"
     },
     "wof:country":"LV",
     "wof:geomhash":"390575cec95e7ca95dcd01181ce2fd7d",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038509,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Greid\u0101ni",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

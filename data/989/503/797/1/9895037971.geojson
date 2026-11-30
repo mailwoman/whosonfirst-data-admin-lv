@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145425"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8420501229812: \"1ddd6416-929e-4516-91e9-38c327a44b70\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145425
+        "gn:id":13145425,
+        "ovtr:id":"1ddd6416-929e-4516-91e9-38c327a44b70"
     },
     "wof:country":"LV",
     "wof:geomhash":"ecc29dfa45344c0d3573cb3182ac6fd9",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037971,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dekterova",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

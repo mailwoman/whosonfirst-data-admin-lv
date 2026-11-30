@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147188"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8001234381109: \"5eab8d97-c381-467c-8c9c-e15bf05e8a06\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147188
+        "gn:id":13147188,
+        "ovtr:id":"5eab8d97-c381-467c-8c9c-e15bf05e8a06"
     },
     "wof:country":"LV",
     "wof:geomhash":"73bddd829eb9e3632b4b8a0330cbd8b0",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039721,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Br\u012bveri",
     "wof:parent_id":85685833,
     "wof:placetype":"locality",

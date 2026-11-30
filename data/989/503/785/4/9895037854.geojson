@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13145307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13145307"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8407498225115: \"264410a4-9028-4260-a9a1-740840e730a4\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13145307
+        "gn:id":13145307,
+        "ovtr:id":"264410a4-9028-4260-a9a1-740840e730a4"
     },
     "wof:country":"LV",
     "wof:geomhash":"52668307a85d04ef2042588698514fd9",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895037854,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diervan\u012b\u0161i",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

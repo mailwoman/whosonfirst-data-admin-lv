@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13146054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13146054"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8023176443256: \"269d18a7-f43b-466e-aa71-70887375de3b\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13146054
+        "gn:id":13146054,
+        "ovtr:id":"269d18a7-f43b-466e-aa71-70887375de3b"
     },
     "wof:country":"LV",
     "wof:geomhash":"102ff8ef916a74cc308338bd75920a70",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895038597,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garst\u0113rdele",
     "wof:parent_id":85686235,
     "wof:placetype":"locality",

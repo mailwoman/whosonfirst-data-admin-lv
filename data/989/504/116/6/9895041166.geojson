@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148652: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148652"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8913953374806: \"25e9b199-422e-4d97-bdfb-6dba4c85dfb3\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148652
+        "gn:id":13148652,
+        "ovtr:id":"25e9b199-422e-4d97-bdfb-6dba4c85dfb3"
     },
     "wof:country":"LV",
     "wof:geomhash":"88808ec8608dd58cac06a6a7096038b4",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895041166,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akle\u0146i\u0161ki",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

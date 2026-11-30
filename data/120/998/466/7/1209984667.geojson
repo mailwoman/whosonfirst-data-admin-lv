@@ -27,6 +27,12 @@
     "lbl:bbox":"27.16833,56.35,27.20833,56.39",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795298221478: \"355ccbde-9b41-4cbd-a9e3-becaaf319a77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":454285
+        "gn:id":454285,
+        "ovtr:id":"355ccbde-9b41-4cbd-a9e3-becaaf319a77"
     },
     "wof:country":"LV",
     "wof:geomhash":"f33f4b22990d437f35885d7479a92349",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209984667,
-    "wof:lastmodified":1566598923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vertuksna",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

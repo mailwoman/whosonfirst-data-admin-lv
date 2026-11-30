@@ -27,6 +27,12 @@
     "lbl:bbox":"26.79626,55.94769,26.83626,55.98769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156435186572: \"663298f0-2b04-4484-b5a0-988b33d69724\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":460683
+        "gn:id":460683,
+        "ovtr:id":"663298f0-2b04-4484-b5a0-988b33d69724"
     },
     "wof:country":"LV",
     "wof:geomhash":"177ffa3fc61d506c6812141d24a0e18e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292992599,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buteniski",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",

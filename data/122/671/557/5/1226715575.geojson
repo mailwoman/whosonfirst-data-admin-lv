@@ -27,6 +27,12 @@
     "lbl:bbox":"27.93351,56.48638,27.97351,56.52638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789052288600: \"8352b869-4a46-4bc5-8b06-41865134efa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":456948
+        "gn:id":456948,
+        "ovtr:id":"8352b869-4a46-4bc5-8b06-41865134efa4"
     },
     "wof:country":"LV",
     "wof:geomhash":"682eec90e0ea9a421cbe90134fbcd7b3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226715575,
-    "wof:lastmodified":1795732496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ozupine",
     "wof:parent_id":85686037,
     "wof:placetype":"locality",

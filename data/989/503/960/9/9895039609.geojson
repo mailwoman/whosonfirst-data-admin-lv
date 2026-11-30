@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13147075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13147075"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8179029978475: \"31b07f17-d08f-4359-9985-738a34d40fe4\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13147075
+        "gn:id":13147075,
+        "ovtr:id":"31b07f17-d08f-4359-9985-738a34d40fe4"
     },
     "wof:country":"LV",
     "wof:geomhash":"ebc50619e5527dc83ad3836fd29448cd",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895039609,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ap\u0161inieki",
     "wof:parent_id":85686095,
     "wof:placetype":"locality",

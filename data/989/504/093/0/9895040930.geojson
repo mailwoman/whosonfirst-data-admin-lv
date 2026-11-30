@@ -47,6 +47,10 @@
             "citation":"GeoNames row 13148414: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/13148414"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8680863893122: \"c6362b80-3277-42da-94a7-54b8878e8153\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":13148414
+        "gn:id":13148414,
+        "ovtr:id":"c6362b80-3277-42da-94a7-54b8878e8153"
     },
     "wof:country":"LV",
     "wof:geomhash":"0474accdf5f07c5a6d9003ca28f13743",
@@ -71,7 +76,7 @@
         }
     ],
     "wof:id":9895040930,
-    "wof:lastmodified":1795932861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brente\u013ci\u0161ki",
     "wof:parent_id":9895008382,
     "wof:placetype":"locality",
